@@ -1,1 +1,1 @@
-adadasd
+"I can render a blue in opengl"
